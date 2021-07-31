@@ -44,7 +44,7 @@ git clone https://github.com/JackFurby/Bootscout-theme.git
 cd Bootscout-theme
 ```
 
-7. Start the WordPress development environment. As we are already in the theme directory this will be activated on the local WordPress site.
+7. Start the WordPress development environment. As we are already in the theme directory this will be installed on the local WordPress site but you may need to activate it yourself.
 
 ``` sh
 wp-env start
