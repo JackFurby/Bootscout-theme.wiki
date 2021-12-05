@@ -7,7 +7,7 @@ Credit: This guide is based on the steps from Wordpress.org and can be found [he
 1. Download Node Version Manager (nvm)
 	
 ``` sh
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
 ```
 
 2. Quit and restart terminal
