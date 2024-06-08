@@ -6,7 +6,7 @@ Bootscout version numbers are in the format `Major.Minor.Patch`.
 
 **Major** changes will include any large changes to the theme. These changes may introduce new features and will almost always require website maintainers to make changes to their website.  
 **Minor** changes may introduce new features and on may require website maintainers to make changes to their websites.   
-**Patches** will not introduce new features but instead will make small changes such as bug fixes.
+**Patches** are small updates such as bug fixes and compatibility improvements.
 
 To update the version number update the corresponding text in `package.json`, `package-lock.json`, and `style.css`.
 
