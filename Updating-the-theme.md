@@ -12,6 +12,9 @@ To update the version number update the corresponding text in `package.json`, `p
 
 # Creating the zip archive
 
+1. Edit `create_zip.sh` to remove / keep files and folders in the zip archive
+2. Run `sh create_zip.sh`
+
 # Publishing the update
 
 * Github  
