@@ -2,7 +2,7 @@
 
 Credit: This guide is based on the steps from Wordpress.org and can be found [here](https://developer.wordpress.org/block-editor/handbook/tutorials/devenv/).
 
-This guide assumes you have conda/anaconda installed on your system.
+This guide assumes you have conda/anaconda and docker installed on your system.
 
 ## Quick start 
 
